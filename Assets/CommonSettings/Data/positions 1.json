@@ -1,0 +1,890 @@
+[
+    {
+        "name": "Cylinder_140",
+        "pos": {
+            "x": 0.9787650108337402,
+            "y": 4.415535926818848,
+            "z": -1.0168437957763672
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.6824655532836914,
+            "z": 0.0,
+            "w": -0.7309178113937378
+        },
+        "properties": {
+            "CMC_Id": 1777295135,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777295092,
+            "CMC_RootObjectName": "Chair_10c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.6824655532836914,
+            "CMC_Rotation_Scalar_Part": 0.7309178113937378
+        }
+    },
+    {
+        "name": "trash_can_01",
+        "pos": {
+            "x": 0.17869329452514648,
+            "y": 4.415535926818848,
+            "z": 3.355998992919922
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1777296936,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296917,
+            "CMC_RootObjectName": "TrashCan_2c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Table_01",
+        "pos": {
+            "x": 0.8492331504821777,
+            "y": 4.415535926818848,
+            "z": 2.5332202911376953
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1777296959,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296944,
+            "CMC_RootObjectName": "Table_12c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Cylinder_150",
+        "pos": {
+            "x": -2.137392520904541,
+            "y": 6.981194496154785,
+            "z": 0.5046310424804688
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1777296976,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296960,
+            "CMC_RootObjectName": "WallClock_1c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "whiteboard",
+        "pos": {
+            "x": -1.1240792274475098,
+            "y": 4.415535926818848,
+            "z": 0.2135162353515625
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.33865079283714294,
+            "z": 0.0,
+            "w": -0.940912127494812
+        },
+        "properties": {
+            "CMC_Id": 1777296995,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296978,
+            "CMC_RootObjectName": "Board_2c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.33865079283714294,
+            "CMC_Rotation_Scalar_Part": 0.940912127494812
+        }
+    },
+    {
+        "name": "Table_02",
+        "pos": {
+            "x": 1.9715399742126465,
+            "y": 4.415535926818848,
+            "z": 1.4109134674072266
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1777296959,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296944,
+            "CMC_RootObjectName": "Table_12c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Table_03",
+        "pos": {
+            "x": 0.33934545516967773,
+            "y": 4.415535926818848,
+            "z": 2.0233325958251953
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1777296959,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296944,
+            "CMC_RootObjectName": "Table_12c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Table_04",
+        "pos": {
+            "x": 1.4616522789001465,
+            "y": 4.415535926818848,
+            "z": 0.9010257720947266
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1777296959,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296944,
+            "CMC_RootObjectName": "Table_12c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "trash_can_02",
+        "pos": {
+            "x": -0.35494470596313477,
+            "y": 4.415535926818848,
+            "z": 2.8223609924316406
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1777296936,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777296917,
+            "CMC_RootObjectName": "TrashCan_2c",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Wall_1a_1",
+        "pos": {
+            "x": -1.2331795692443848,
+            "y": 4.33553409576416,
+            "z": -0.6603946685791016
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778119541,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1778053617,
+            "CMC_RootObjectName": "Wall_1a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Wall_1a",
+        "pos": {
+            "x": 2.3023505210876465,
+            "y": 4.33553409576416,
+            "z": -0.6603927612304688
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795042037964
+        },
+        "properties": {
+            "CMC_Id": 1778119549,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1778053617,
+            "CMC_RootObjectName": "Wall_1a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795042037964
+        }
+    },
+    {
+        "name": "Floor_12a",
+        "pos": {
+            "x": 0.5344290733337402,
+            "y": 4.0355730056762695,
+            "z": 0.8950824737548828
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778119572,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1778053615,
+            "CMC_RootObjectName": "Floor_12a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "CornerColumn",
+        "pos": {
+            "x": 0.5345816612243652,
+            "y": 4.33553409576416,
+            "z": -2.42816162109375
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778119583,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1778063140,
+            "CMC_RootObjectName": "CornerColumn.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Chair_12a_1",
+        "pos": {
+            "x": -0.042780399322509766,
+            "y": 4.415535926818848,
+            "z": 1.8089714050292969
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778119789,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777893612,
+            "CMC_RootObjectName": "Chair_12a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Chair_12a",
+        "pos": {
+            "x": 1.3219656944274902,
+            "y": 4.415535926818848,
+            "z": 0.5639457702636719
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778119799,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777893612,
+            "CMC_RootObjectName": "Chair_12a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Chair_12a_2",
+        "pos": {
+            "x": 1.1174063682556152,
+            "y": 4.415535926818848,
+            "z": 2.837665557861328
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1778119839,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777893612,
+            "CMC_RootObjectName": "Chair_12a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Chair_12a_3",
+        "pos": {
+            "x": 2.2809271812438965,
+            "y": 4.415535926818848,
+            "z": 1.6184349060058594
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1778119846,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777893612,
+            "CMC_RootObjectName": "Chair_12a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Painting_1b",
+        "pos": {
+            "x": 3.2818655967712402,
+            "y": 5.638054847717285,
+            "z": 0.5669231414794922
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795042037964
+        },
+        "properties": {
+            "CMC_Id": 1778120137,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777885738,
+            "CMC_RootObjectName": "Painting_1b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795042037964
+        }
+    },
+    {
+        "name": "Book_Open_1b",
+        "pos": {
+            "x": 2.056394100189209,
+            "y": 5.376931190490723,
+            "z": 1.3696002960205078
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778120276,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777974898,
+            "CMC_RootObjectName": "Book_Open_1b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Book_3b_1",
+        "pos": {
+            "x": 1.1319937705993652,
+            "y": 5.376931190490723,
+            "z": 1.4205703735351562
+        },
+        "rotation": {
+            "x": -0.0,
+            "y": -0.7958335280418396,
+            "z": -0.0,
+            "w": -0.6055155396461487
+        },
+        "properties": {
+            "CMC_Id": 1778120293,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889000,
+            "CMC_RootObjectName": "Book_3b.001",
+            "CMC_Rotation_X": -0.0,
+            "CMC_Rotation_Y": -0.0,
+            "CMC_Rotation_Z": -0.7958335280418396,
+            "CMC_Rotation_Scalar_Part": 0.6055155396461487
+        }
+    },
+    {
+        "name": "Book_3a",
+        "pos": {
+            "x": 0.9932608604431152,
+            "y": 5.376931190490723,
+            "z": 2.423585891723633
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.5814200639724731,
+            "z": 0.0,
+            "w": -0.8136035203933716
+        },
+        "properties": {
+            "CMC_Id": 1778120300,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889003,
+            "CMC_RootObjectName": "Book_3a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.5814200639724731,
+            "CMC_Rotation_Scalar_Part": 0.8136035203933716
+        }
+    },
+    {
+        "name": "Painting_4c",
+        "pos": {
+            "x": -2.4330849647521973,
+            "y": 5.699311256408691,
+            "z": 0.7731666564941406
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778120378,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777876402,
+            "CMC_RootObjectName": "Painting_4c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Cabinet_5a",
+        "pos": {
+            "x": 0.2808661460876465,
+            "y": 5.813939094543457,
+            "z": -1.794057846069336
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778120790,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889954,
+            "CMC_RootObjectName": "Cabinet_5a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Book_2a",
+        "pos": {
+            "x": 0.14568853378295898,
+            "y": 5.376931190490723,
+            "z": 2.349884033203125
+        },
+        "rotation": {
+            "x": -0.0,
+            "y": -0.983586311340332,
+            "z": -0.0,
+            "w": -0.18043842911720276
+        },
+        "properties": {
+            "CMC_Id": 1778120995,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889024,
+            "CMC_RootObjectName": "Book_2a.001",
+            "CMC_Rotation_X": -0.0,
+            "CMC_Rotation_Y": -0.0,
+            "CMC_Rotation_Z": -0.983586311340332,
+            "CMC_Rotation_Scalar_Part": 0.18043842911720276
+        }
+    },
+    {
+        "name": "Book_1c",
+        "pos": {
+            "x": 0.14568090438842773,
+            "y": 5.4670000076293945,
+            "z": 2.3498897552490234
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9988365769386292,
+            "z": 0.0,
+            "w": -0.048223674297332764
+        },
+        "properties": {
+            "CMC_Id": 1778121009,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777514318,
+            "CMC_RootObjectName": "Book_1c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9988365769386292,
+            "CMC_Rotation_Scalar_Part": 0.048223674297332764
+        }
+    },
+    {
+        "name": "Holder_4b",
+        "pos": {
+            "x": 0.9224448204040527,
+            "y": 5.376931190490723,
+            "z": 1.7900142669677734
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778121049,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777905473,
+            "CMC_RootObjectName": "Holder_4b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Folder_1c",
+        "pos": {
+            "x": 2.0306525230407715,
+            "y": 5.376931190490723,
+            "z": 0.6524810791015625
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778121324,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777295634,
+            "CMC_RootObjectName": "Folder_1c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Folder_1b",
+        "pos": {
+            "x": 1.9583945274353027,
+            "y": 5.376931190490723,
+            "z": 0.7247390747070312
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778121333,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889190,
+            "CMC_RootObjectName": "Folder_1b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Book_3c",
+        "pos": {
+            "x": 0.47372961044311523,
+            "y": 6.446316719055176,
+            "z": -1.9416637420654297
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1778121350,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777514331,
+            "CMC_RootObjectName": "Book_3c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Book_3b",
+        "pos": {
+            "x": 0.48268651962280273,
+            "y": 6.1985979080200195,
+            "z": -1.922323226928711
+        },
+        "rotation": {
+            "x": -0.6114779114723206,
+            "y": 0.6114778518676758,
+            "z": 0.35509827733039856,
+            "w": -0.35509830713272095
+        },
+        "properties": {
+            "CMC_Id": 1778121358,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777889000,
+            "CMC_RootObjectName": "Book_3b.001",
+            "CMC_Rotation_X": -0.6114779114723206,
+            "CMC_Rotation_Y": 0.35509827733039856,
+            "CMC_Rotation_Z": 0.6114778518676758,
+            "CMC_Rotation_Scalar_Part": 0.35509830713272095
+        }
+    },
+    {
+        "name": "Book_2c",
+        "pos": {
+            "x": 0.47372961044311523,
+            "y": 6.361992835998535,
+            "z": -1.9416637420654297
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.9238795638084412,
+            "z": 0.0,
+            "w": -0.38268333673477173
+        },
+        "properties": {
+            "CMC_Id": 1778121365,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777514325,
+            "CMC_RootObjectName": "Book_2c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.9238795638084412,
+            "CMC_Rotation_Scalar_Part": 0.38268333673477173
+        }
+    },
+    {
+        "name": "Pot_Rect_1c",
+        "pos": {
+            "x": -2.3295388221740723,
+            "y": 4.415535926818848,
+            "z": 1.0987586975097656
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778121773,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777515355,
+            "CMC_RootObjectName": "Pot_Rect_1c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Plant_6a",
+        "pos": {
+            "x": -2.3295388221740723,
+            "y": 4.857121467590332,
+            "z": 1.0987567901611328
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778121798,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777782422,
+            "CMC_RootObjectName": "Plant_6a.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Window_14b",
+        "pos": {
+            "x": 1.9759879112243652,
+            "y": 5.472367286682129,
+            "z": -0.546905517578125
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": 0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795042037964
+        },
+        "properties": {
+            "CMC_Id": 1778122161,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777865298,
+            "CMC_RootObjectName": "Window_14b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": 0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795042037964
+        }
+    },
+    {
+        "name": "Window_14b_1",
+        "pos": {
+            "x": -0.901461124420166,
+            "y": 5.479710578918457,
+            "z": -0.5522670745849609
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778122491,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777865298,
+            "CMC_RootObjectName": "Window_14b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Cabinet_3c",
+        "pos": {
+            "x": 0.41113805770874023,
+            "y": 4.415535926818848,
+            "z": -1.5757427215576172
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778123136,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1777300894,
+            "CMC_RootObjectName": "Cabinet_3c.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    },
+    {
+        "name": "Floor_Tile_3b",
+        "pos": {
+            "x": 0.5345892906188965,
+            "y": 4.33553409576416,
+            "z": 1.1073741912841797
+        },
+        "rotation": {
+            "x": 0.0,
+            "y": -0.3826834559440613,
+            "z": 0.0,
+            "w": -0.9238795638084412
+        },
+        "properties": {
+            "CMC_Id": 1778222189,
+            "CMC_IsRootObject": false,
+            "CMC_RootObjectId": 1778221588,
+            "CMC_RootObjectName": "Floor_Tile_3b.001",
+            "CMC_Rotation_X": 0.0,
+            "CMC_Rotation_Y": 0.0,
+            "CMC_Rotation_Z": -0.3826834559440613,
+            "CMC_Rotation_Scalar_Part": 0.9238795638084412
+        }
+    }
+]
